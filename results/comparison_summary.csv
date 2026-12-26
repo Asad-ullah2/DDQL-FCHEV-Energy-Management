@@ -1,0 +1,4 @@
+controller,duration_s,initial_soc,final_soc,mean_abs_soc_deviation_from_0.7,mean_fuel_cell_power_kw,peak_fuel_cell_power_kw
+Rule based,1180,0.7000,0.5992,0.0607,0.938,3.251
+Q-learning,1180,0.7000,0.4019,0.1469,0.037,5.549
+DDQL,1180,0.7000,0.4002,0.1461,0.029,5.477
